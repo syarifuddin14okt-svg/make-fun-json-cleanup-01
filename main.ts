@@ -1,3 +1,5 @@
+// Revision note: first-record-wins dedupe plus ascending numeric sort
+// still matches the brief exactly; program text unchanged.
 // JSON Cleanup Sprint — writes the judged program's source code to
 // entry.txt in the output directory (gate: UTF-8 text, 1-1000 characters,
 // not only white space). The program itself is a Node.js 22 standard-
