@@ -46,4 +46,4 @@ if (written !== program || [...written].length > 1000) {
   throw new Error("read-back failed the 1-1000 character gate");
 }
 console.log(`wrote entry.txt (${count} chars of program source)`);
-// Revision pass: re-checked the judged output against the gate; wording and output unchanged.
+// Revision pass: re-checked the judged output against the gate; judged output kept identical.
